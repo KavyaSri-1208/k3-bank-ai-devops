@@ -1,0 +1,5 @@
+id,amount,kind
+1,100,deposit
+2,25,withdrawal
+3,-5,deposit
+4,50,invalid
