@@ -26,7 +26,7 @@ services:
   frontend:
     image: kavyasri1208/k3-bank:frontend
     ports:
-      - "8501:8501"
+      - "8503:8501"
 
   genai:
     image: kavyasri1208/k3-bank:genai
