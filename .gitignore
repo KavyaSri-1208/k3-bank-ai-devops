@@ -8,3 +8,17 @@ node_modules/
 dist/
 ai-response.txt
 .pytest_cache/
+
+# Security exclusions
+.env.*
+!.env.example
+*.ppk
+*.key
+*.sql.gz
+*.dump
+*.bak
+
+# Generated reports
+reports/*.txt
+test-results.xml
+integration-results.xml
