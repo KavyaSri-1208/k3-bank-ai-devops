@@ -326,9 +326,9 @@ PY
                             | grep -c "^1/1$" || true)
 
                         if [ "$READY" -eq 4 ] && \
-                           curl --max-time 5 -fsS http://localhost:8001/health && \
-                           curl --max-time 5 -fsS http://localhost:8503/api/health && \
-                           curl --max-time 5 -fsS http://localhost:8502/_stcore/health
+                           curl --max-time 5 -fsS http://127.0.0.1:8001/health && \
+                           curl --max-time 5 -fsS http://127.0.0.1:8503/api/health && \
+                           curl --max-time 5 -fsS http://127.0.0.1:8502/_stcore/health
                         then
                             echo "Deployment Verification: PASS"
                             exit 0
